@@ -1,0 +1,17 @@
+/* Refinements on the existing Veltrix Bootstrap 4 layout. */
+body{background:#f3f6f8;color:#344454} .card{border:1px solid #e5ebef;border-radius:10px;box-shadow:0 3px 14px rgba(32,52,72,.035);margin-bottom:24px}.card-body{padding:26px}.page-title-box{padding:26px 0}.page-title{font-weight:600}.logo{font-size:18px!important;letter-spacing:.2px}#sidebar-menu a.active{background:rgba(85,110,230,.12);color:#b8c5ff!important;border-left:3px solid #93a7ff}label.form-group{display:inline-block;vertical-align:top;min-width:220px;max-width:100%;margin:0 16px 18px 0}label.form-group textarea{min-width:280px;min-height:100px}input,select,textarea{margin-top:7px}.form-control{border-color:#dce3e9;border-radius:6px;min-height:40px}.btn{border-radius:6px;padding:9px 17px}.btn:focus,a:focus,input:focus,select:focus,textarea:focus{outline:2px solid #859ae5;outline-offset:2px}.alert{border-radius:8px}.table td,.table th{vertical-align:middle;padding:15px}.table thead th{background:#f6f8fb;border-top:0}pre{background:#f6f8fb;padding:18px;max-height:320px;white-space:pre-wrap;overflow-wrap:anywhere}.model-version{overflow-wrap:anywhere}.preview-image{width:100%;max-height:440px;object-fit:contain;background:#f3f6f8;border-radius:8px}.stat-value{font-size:30px;font-weight:600;color:#35495d}.empty-state{text-align:center;padding:40px 20px;color:#67788a}@media(max-width:767px){.card-body{padding:18px}label.form-group{display:block;width:100%;min-width:0}label.form-group textarea{min-width:0;width:100%}.navbar-custom .nav-user{font-size:12px}.logo{font-size:15px!important}}
+
+.sawit-top-brand img { vertical-align: middle; }
+.sawit-top-brand .logo-light { margin-left: 5px; }
+.sawit-side-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 16px 20px;
+    color: #f0fbf5;
+}
+.sawit-side-brand:hover { color: #b9e69f; }
+.sawit-side-brand small { display: block; color: #c1d8cc; }
+.enlarged .sawit-side-brand { justify-content: center; padding-inline: 0; }
+.enlarged .sawit-side-brand span,
+.enlarged .sawit-top-brand .logo-light { display: none; }

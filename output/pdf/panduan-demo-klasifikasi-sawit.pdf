@@ -1,0 +1,926 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Author (Panduan Sistem)
+/CreationDate (D\07220261107151154\05307\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261107151154\05307\04700\047)
+/Subject (\050unspecified\051)
+/Title (Panduan Demo Klasifikasi Sawit)
+/Trapped (\057False)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 4
+/Kids [ 4 0 R 12 0 R 17 0 R 20 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Annots [ 5 0 R ]
+/Contents 6 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 7 0 R
+/F1-0 8 0 R
+/F2 9 0 R
+/F3 10 0 R
+/F4 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (http\072\057\057127\0560\0560\0561\0728000)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 240.856 280.6898 341.77 293.8898 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+6 0 obj
+<<
+/Length 4346
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.090196 .380392 .282353 rg
+n 0 833.8898 595.2756 8 re f*
+.807843 .866667 .835294 RG
+n 49 40 m 546.2756 40 l S
+.27451 .380392 .345098 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 49 25 Tm (KLASIFIKASI SAWIT  /  PANDUAN DEMO UNTUK WULAN) Tj T* ET
+BT 1 0 0 1 528.7616 25 Tm (1 / 3) Tj T* ET
+q
+1 0 0 1 55 768.8898 cm
+q
+.090196 .380392 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 10 Tf 14 TL (01 / PERSIAPAN) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 728.8898 cm
+q
+.090196 .168627 .14902 rg
+BT 1 0 0 1 0 4 Tm /F2 27 Tf 31 TL (Nyalakan tiga terminal) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 687.8898 cm
+q
+.090196 .168627 .14902 rg
+BT 1 0 0 1 0 21 Tm /F1 11 Tf 16 TL (Panduan ini untuk PC Windows yang sudah disiapkan. Mulai dari Laragon, lalu buka tiga tab) Tj T* (PowerShell.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 648.8898 cm
+q
+BT 1 0 0 1 0 21 Tm 16 TL /F2 11 Tf .090196 .168627 .14902 rg (Sebelum mulai:) Tj /F1 11 Tf ( klik ) Tj /F2 11 Tf (Start All) Tj /F1 11 Tf ( di Laragon agar MySQL berjalan. Di setiap terminal, masuk ke folder) Tj T* (proyek yang sama.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 49 610.8898 cm
+q
+.929412 .964706 .945098 rg
+n 0 31 497.2756 -31 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 12 9 cm
+q
+.090196 .168627 .14902 rg
+BT 1 0 0 1 0 4.4 Tm /F3 8.6 Tf 13 TL (cd C:\\laragon\\www\\klasifikasi-sawit) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 55 602.8898 cm
+Q
+q
+1 0 0 1 55 574.8898 cm
+q
+.090196 .380392 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 13 Tf 17 TL (Terminal 1 | Laravel) Tj T* ET
+Q
+Q
+q
+1 0 0 1 49 539.8898 cm
+q
+.929412 .964706 .945098 rg
+n 0 31 497.2756 -31 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 12 9 cm
+q
+.090196 .168627 .14902 rg
+BT 1 0 0 1 0 4.4 Tm /F3 8.6 Tf 13 TL (php artisan serve) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 55 531.8898 cm
+Q
+q
+1 0 0 1 55 515.8898 cm
+q
+.090196 .168627 .14902 rg
+BT 1 0 0 1 0 5 Tm /F1 11 Tf 16 TL (Membuka aplikasi web, termasuk halaman admin dan identifikasi.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 487.8898 cm
+q
+.090196 .380392 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 13 Tf 17 TL (Terminal 2 | API Python) Tj T* ET
+Q
+Q
+q
+1 0 0 1 49 452.8898 cm
+q
+.929412 .964706 .945098 rg
+n 0 31 497.2756 -31 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 12 9 cm
+q
+.090196 .168627 .14902 rg
+BT 1 0 0 1 0 4.4 Tm /F3 8.6 Tf 13 TL (powershell -ExecutionPolicy Bypass -File .\\ml-service\\start-api.ps1) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 55 444.8898 cm
+Q
+q
+1 0 0 1 55 428.8898 cm
+q
+.090196 .168627 .14902 rg
+BT 1 0 0 1 0 5 Tm /F1 11 Tf 16 TL (Menjalankan layanan yang memproses foto dan memakai model aktif untuk memprediksi.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 400.8898 cm
+q
+.090196 .380392 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 13 Tf 17 TL (Terminal 3 | Worker training) Tj T* ET
+Q
+Q
+q
+1 0 0 1 49 365.8898 cm
+q
+.929412 .964706 .945098 rg
+n 0 31 497.2756 -31 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 12 9 cm
+q
+.090196 .168627 .14902 rg
+BT 1 0 0 1 0 4.4 Tm /F3 8.6 Tf 13 TL (php artisan queue:work model-training --queue=model-training --sleep=1 --timeout=0) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 55 357.8898 cm
+Q
+q
+1 0 0 1 55 325.8898 cm
+q
+.090196 .168627 .14902 rg
+BT 1 0 0 1 0 21 Tm /F1 11 Tf 16 TL (Mengambil pekerjaan training dari antrean dan menjalankannya di belakang layar. Terminal boleh) Tj T* (terlihat diam saat antrean kosong.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 297.8898 cm
+q
+.090196 .380392 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 13 Tf 17 TL (Buka aplikasi) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 261.8898 cm
+q
+.090196 .380392 .282353 RG
+n 185.856 19.625 m 286.77 19.625 l S
+BT 1 0 0 1 0 21 Tm 16 TL /F1 11 Tf .090196 .168627 .14902 rg (Biarkan ketiga terminal terbuka. Buka ) Tj .090196 .380392 .282353 rg (http://127.0.0.1:8000) Tj .090196 .168627 .14902 rg ( dan login sebagai ) Tj /F2 11 Tf (admin) Tj /F1 11 Tf ( untuk mulai) Tj T* (demo training.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 49 188.8898 cm
+q
+.929412 .964706 .945098 rg
+n 0 66 497.2756 -66 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 12 9 cm
+q
+BT 1 0 0 1 0 37 Tm 16 TL /F2 11 Tf .090196 .168627 .14902 rg (Kalimat demo) Tj /F1 11 Tf  T* (Laravel mengurus halaman web, Python mengurus pemrosesan dan prediksi, dan worker) Tj T* (menjalankan permintaan training di belakang layar.) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 55 180.8898 cm
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+500.2756 18 46 17 re
+f*
+0.27451 0.380392 0.345098 rg
+BT
+/F1-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 528.7616 25 Tm
+(1 \057 4) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F4
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/Contents 13 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 14 0 R
+/F1-0 15 0 R
+/F2 16 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+13 0 obj
+<<
+/Length 4181
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.090196 .380392 .282353 rg
+n 0 833.8898 595.2756 8 re f*
+q
+1 0 0 1 55 768.8898 cm
+q
+.090196 .380392 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 10 Tf 14 TL (01 / LANJUTAN PERSIAPAN) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 728.8898 cm
+q
+.090196 .168627 .14902 rg
+BT 1 0 0 1 0 4 Tm /F2 27 Tf 31 TL (Kenali alat di balik sistem) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 671.8898 cm
+q
+BT 1 0 0 1 0 37 Tm 16 TL /F2 11 Tf .090196 .168627 .14902 rg (Laravel) Tj /F1 11 Tf ( mengurus halaman web dan antrean training. ) Tj /F2 11 Tf (Python) Tj /F1 11 Tf ( adalah bahasa untuk menulis) Tj T* (program pengolahan foto, training, dan prediksi. Laravel mengirim foto ke program Python melalui) Tj T* /F2 11 Tf (API) Tj /F1 11 Tf (, yaitu jalur komunikasi yang di proyek ini dibuat dengan library ) Tj /F2 11 Tf (FastAPI) Tj /F1 11 Tf (.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 647.8898 cm
+q
+.090196 .380392 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 13 Tf 17 TL (Apa itu library?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 611.8898 cm
+q
+.090196 .168627 .14902 rg
+BT 1 0 0 1 0 21 Tm /F1 11 Tf 16 TL (Library adalah kumpulan alat siap pakai yang bisa dipanggil dari kode. Berikut alat dan metode) Tj T* (yang digunakan di proyek ini.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 589.8898 cm
+q
+.090196 .380392 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Pillow) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 555.8898 cm
+q
+.090196 .168627 .14902 rg
+BT 1 0 0 1 0 21 Tm /F1 11 Tf 16 TL (Library pengolah gambar. Pillow membuka foto, membetulkan orientasi, dan menyeragamkan) Tj T* (ukurannya menjadi 128 x 128 piksel.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 533.8898 cm
+q
+.090196 .380392 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (MobileNetV2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 499.8898 cm
+q
+.090196 .168627 .14902 rg
+BT 1 0 0 1 0 21 Tm /F1 11 Tf 16 TL (Rancangan jaringan saraf untuk mengambil ciri visual dari gambar berwarna. Training penelitian) Tj T* (memakai bobot awal ImageNet.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 477.8898 cm
+q
+.090196 .380392 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (GLCM dan scikit-image) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 443.8898 cm
+q
+.090196 .168627 .14902 rg
+BT 1 0 0 1 0 21 Tm /F1 11 Tf 16 TL (GLCM adalah metode untuk mengukur tekstur dari pola piksel abu-abu yang berdekatan.) Tj T* (scikit-image adalah library yang membantu menghitung 24 angka tekstur dari satu foto.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 421.8898 cm
+q
+.090196 .380392 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Keras dan TensorFlow) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 387.8898 cm
+q
+.090196 .168627 .14902 rg
+BT 1 0 0 1 0 21 Tm /F1 11 Tf 16 TL (Keras adalah alat untuk menyusun dan melatih model, dipanggil dari Python melalui tf.keras.) Tj T* (TensorFlow menjalankan perhitungan saat model belajar dan saat memberi prediksi.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 363.8898 cm
+q
+.090196 .380392 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 13 Tf 17 TL (Contoh satu foto Ganoderma) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 279.8898 cm
+q
+BT 1 0 0 1 0 69 Tm 16 TL /F2 11 Tf .090196 .168627 .14902 rg (Saat training:) Tj /F1 11 Tf ( Foto yang sudah diberi label Ganoderma disiapkan oleh Pillow. MobileNetV2) Tj T* (membaca versi berwarna dan GLCM mengukur tekstur versi abu-abu. Model menggabungkan) Tj T* (kedua ciri, membandingkan skornya dengan label asli, lalu menyesuaikan ) Tj /F2 11 Tf (bobot) Tj /F1 11 Tf (, yaitu angka di) Tj T* (dalam model yang memengaruhi prediksi. Setelah validasi dan pengujian, model terpilih disimpan) Tj T* (sebagai satu versi.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 224.8898 cm
+q
+BT 1 0 0 1 0 37 Tm 16 TL /F2 11 Tf .090196 .168627 .14902 rg (Saat identifikasi:) Tj /F1 11 Tf ( Foto baru disiapkan dengan cara yang sama. Model aktif memakai bobot) Tj T* (tersimpan untuk memberi skor ke enam kelas. Laravel menampilkan kelas dengan skor tertinggi) Tj T* (dan menyimpannya ke riwayat. Bobot tetap sama sepanjang proses ini.) Tj T* ET
+Q
+Q
+.807843 .866667 .835294 RG
+n 49 40 m 546.2756 40 l S
+.27451 .380392 .345098 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 49 25 Tm (KLASIFIKASI SAWIT  /  PANDUAN DEMO UNTUK WULAN) Tj T* ET
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+500.2756 18 46 17 re
+f*
+0.27451 0.380392 0.345098 rg
+BT
+/F1-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 528.7616 25 Tm
+(2 \057 4) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+14 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+15 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+16 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+17 0 obj
+<<
+/Contents 18 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 7 0 R
+/F1-0 19 0 R
+/F2 9 0 R
+/F3 10 0 R
+/F4 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+18 0 obj
+<<
+/Length 4308
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.090196 .380392 .282353 rg
+n 0 833.8898 595.2756 8 re f*
+.807843 .866667 .835294 RG
+n 49 40 m 546.2756 40 l S
+.27451 .380392 .345098 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 49 25 Tm (KLASIFIKASI SAWIT  /  PANDUAN DEMO UNTUK WULAN) Tj T* ET
+BT 1 0 0 1 528.7616 25 Tm (2 / 3) Tj T* ET
+q
+1 0 0 1 55 768.8898 cm
+q
+.090196 .380392 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 10 Tf 14 TL (02 / TRAINING) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 728.8898 cm
+q
+.090196 .168627 .14902 rg
+BT 1 0 0 1 0 4 Tm /F2 27 Tf 31 TL (Latih dan aktifkan model) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 687.8898 cm
+q
+BT 1 0 0 1 0 21 Tm 16 TL /F1 11 Tf .090196 .168627 .14902 rg (Mulai dari menu ) Tj /F2 11 Tf (Dataset Citra) Tj /F1 11 Tf (. Pada instalasi demo yang sudah disiapkan, 272 foto final telah) Tj T* (tersedia.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 659.8898 cm
+q
+.090196 .380392 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 13 Tf 17 TL (1. Buat snapshot dataset) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 607.8898 cm
+q
+BT 1 0 0 1 0 37 Tm 16 TL /F1 11 Tf .090196 .168627 .14902 rg (Klik ) Tj /F2 11 Tf (Buat Snapshot Dataset) Tj /F1 11 Tf (. Snapshot membekukan salinan foto, label, dan pembagian data.) Tj T* (Untuk snapshot contoh, ada ) Tj /F2 11 Tf (190 foto latih, 41 validasi, dan 41 uji) Tj /F1 11 Tf (. Dataset yang diedit kemudian) Tj T* (akan tercermin saat membuat snapshot baru.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 579.8898 cm
+q
+.090196 .380392 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 13 Tf 17 TL (2. Periksa, lalu mulai training) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 527.8898 cm
+q
+BT 1 0 0 1 0 37 Tm 16 TL /F1 11 Tf .090196 .168627 .14902 rg (Tinjau hasil audit. Centang konfirmasi setelah memeriksa label, sumber, dan kelompok foto sesuai) Tj T* (informasi yang tersedia. Sumber per foto dan ID kelompok belum lengkap pada arsip ini. Untuk) Tj T* (simulasi cepat, isi ) Tj /F2 11 Tf (1) Tj /F1 11 Tf ( di ) Tj /F2 11 Tf (Batas epoch) Tj /F1 11 Tf ( dan klik ) Tj /F2 11 Tf (Latih Model Baru) Tj /F1 11 Tf (.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 499.8898 cm
+q
+.090196 .380392 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 13 Tf 17 TL (3. Tunggu hingga status Selesai) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 447.8898 cm
+q
+BT 1 0 0 1 0 37 Tm 16 TL /F1 11 Tf .090196 .168627 .14902 rg (Satu ) Tj /F2 11 Tf (epoch) Tj /F1 11 Tf ( berarti satu putaran melalui semua foto latih. Saat belajar, model menggabungkan ciri) Tj T* (visual dari ) Tj /F2 11 Tf (MobileNetV2) Tj /F1 11 Tf ( dengan ) Tj /F2 11 Tf (24 fitur tekstur GLCM) Tj /F1 11 Tf (. Data validasi dipakai untuk memilih bobot) Tj T* (dengan ) Tj /F4 11 Tf (validation loss) Tj /F1 11 Tf ( terendah. Data uji dipakai setelah bobot dipilih.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 408.8898 cm
+q
+BT 1 0 0 1 0 21 Tm 16 TL /F1 11 Tf .090196 .168627 .14902 rg (Klik ) Tj /F2 11 Tf (Perbarui status) Tj /F1 11 Tf ( di Detail Training. Urutannya ) Tj /F2 11 Tf (Antre, Menyiapkan data, Training, Evaluasi,) Tj T* (Selesai) Tj /F1 11 Tf (. Jika Gagal, buka ) Tj /F2 11 Tf (Log training) Tj /F1 11 Tf (. Satu proses training disebut ) Tj /F2 11 Tf (run) Tj /F1 11 Tf (.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 380.8898 cm
+q
+.090196 .380392 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 13 Tf 17 TL (4. Aktifkan hasil run) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 328.8898 cm
+q
+BT 1 0 0 1 0 37 Tm 16 TL /F1 11 Tf .090196 .168627 .14902 rg (Saat status ) Tj /F2 11 Tf (Selesai) Tj /F1 11 Tf (, buka hasil di ) Tj /F2 11 Tf (Lihat Detail) Tj /F1 11 Tf ( dan klik ) Tj /F2 11 Tf (Aktifkan Model) Tj /F1 11 Tf (. Setelah muncul ) Tj /F2 11 Tf (Versi aktif) Tj T* (terverifikasi) Tj /F1 11 Tf (, versi itu siap dipakai untuk identifikasi. ) Tj /F2 11 Tf (Aktifkan Kembali Baseline) Tj /F1 11 Tf ( memakai model) Tj T* (penelitian lama.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 49 255.8898 cm
+q
+.929412 .964706 .945098 rg
+n 0 66 497.2756 -66 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 12 9 cm
+q
+BT 1 0 0 1 0 37 Tm 16 TL /F2 11 Tf .090196 .168627 .14902 rg (Kalimat demo) Tj /F1 11 Tf  T* (Snapshot adalah salinan dataset untuk satu percobaan atau lebih. Run menghasilkan satu versi) Tj T* (model, dan tombol Aktifkan Model menentukan versi yang dipakai untuk identifikasi.) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 55 247.8898 cm
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+500.2756 18 46 17 re
+f*
+0.27451 0.380392 0.345098 rg
+BT
+/F1-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 528.7616 25 Tm
+(3 \057 4) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+19 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+20 0 obj
+<<
+/Contents 21 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 7 0 R
+/F1-0 22 0 R
+/F2 9 0 R
+/F3 10 0 R
+/F4 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+21 0 obj
+<<
+/Length 3826
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.090196 .380392 .282353 rg
+n 0 833.8898 595.2756 8 re f*
+.807843 .866667 .835294 RG
+n 49 40 m 546.2756 40 l S
+.27451 .380392 .345098 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 49 25 Tm (KLASIFIKASI SAWIT  /  PANDUAN DEMO UNTUK WULAN) Tj T* ET
+BT 1 0 0 1 528.7616 25 Tm (3 / 3) Tj T* ET
+q
+1 0 0 1 55 768.8898 cm
+q
+.090196 .380392 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 10 Tf 14 TL (03 / IDENTIFIKASI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 728.8898 cm
+q
+.090196 .168627 .14902 rg
+BT 1 0 0 1 0 4 Tm /F2 27 Tf 31 TL (Dari foto ke prediksi) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 687.8898 cm
+q
+BT 1 0 0 1 0 21 Tm 16 TL /F1 11 Tf .090196 .168627 .14902 rg (Buka menu ) Tj /F2 11 Tf (Identifikasi) Tj /F1 11 Tf (, pilih satu foto JPEG atau PNG, lalu kirim. Gunakan foto baru kalau ingin) Tj T* (mendemokan prediksi pada contoh di luar dataset.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 659.8898 cm
+q
+.090196 .380392 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 13 Tf 17 TL (1. Laravel menerima foto) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 623.8898 cm
+q
+.090196 .168627 .14902 rg
+BT 1 0 0 1 0 21 Tm /F1 11 Tf 16 TL (Laravel memeriksa unggahan dan mengirim gambar ke API Python. Untuk identifikasi, cukup) Tj T* (MySQL, Laravel, dan API Python yang berjalan. Worker dibutuhkan untuk training.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 595.8898 cm
+q
+.090196 .380392 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 13 Tf 17 TL (2. Python menyiapkan dua jenis masukan) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 543.8898 cm
+q
+.090196 .168627 .14902 rg
+BT 1 0 0 1 0 37 Tm /F1 11 Tf 16 TL (Foto disesuaikan orientasinya dan diubah ke RGB 128 x 128 piksel untuk MobileNetV2. Dari) Tj T* (gambar yang sama, Python membuat versi abu-abu dan menghitung 24 fitur tekstur GLCM. Fitur) Tj T* (dinormalisasi memakai statistik yang disimpan saat training.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 515.8898 cm
+q
+.090196 .380392 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 13 Tf 17 TL (3. Model aktif memilih prediksi) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 463.8898 cm
+q
+.090196 .168627 .14902 rg
+BT 1 0 0 1 0 37 Tm /F1 11 Tf 16 TL (Model menggabungkan ciri visual dan tekstur, memberi skor pada enam kelas, lalu memilih kelas) Tj T* (dengan skor tertinggi. Laravel menampilkan prediksi dan menyimpan hasil serta versi model di) Tj T* (riwayat akun.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 435.8898 cm
+q
+.090196 .380392 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 13 Tf 17 TL (Cara membaca dua jenis angka) Tj T* ET
+Q
+Q
+q
+1 0 0 1 55 383.8898 cm
+q
+BT 1 0 0 1 0 37 Tm 16 TL /F2 11 Tf .090196 .168627 .14902 rg (Confidence) Tj /F1 11 Tf ( adalah skor model untuk satu foto. ) Tj /F2 11 Tf (Akurasi uji) Tj /F1 11 Tf ( adalah persentase prediksi benar pada) Tj T* (sekumpulan foto uji. Pada contoh run 1 epoch, akurasi uji ) Tj /F2 11 Tf (65,85%) Tj /F1 11 Tf ( berarti ) Tj /F2 11 Tf (27 dari 41 foto) Tj /F1 11 Tf ( diprediksi) Tj T* (benar. Baseline lama mencatat ) Tj /F2 11 Tf (58,54%) Tj /F1 11 Tf ( pada run yang berbeda.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 49 310.8898 cm
+q
+.929412 .964706 .945098 rg
+n 0 66 497.2756 -66 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 12 9 cm
+q
+BT 1 0 0 1 0 37 Tm 16 TL /F2 11 Tf .090196 .168627 .14902 rg (Kalimat demo) Tj /F1 11 Tf  T* (Saat foto diunggah, Python mengambil ciri visual dan teksturnya. Model yang sedang aktif) Tj T* (memberi prediksi, lalu Laravel menampilkan hasilnya dan menyimpannya ke riwayat.) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 55 302.8898 cm
+Q
+q
+1 0 0 1 55 274.8898 cm
+q
+BT 1 0 0 1 0 18 Tm 14 TL /F1 10 Tf .27451 .380392 .345098 rg (Jika muncul ) Tj /F2 10 Tf (Model belum tersedia) Tj /F1 10 Tf (, pastikan API berjalan dan cek status model aktif di ) Tj /F2 10 Tf (Training & Versi) Tj T* (Model) Tj /F1 10 Tf (.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+500.2756 18 46 17 re
+f*
+0.27451 0.380392 0.345098 rg
+BT
+/F1-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 528.7616 25 Tm
+(4 \057 4) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+22 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 23
+0000000000 65535 f 
+0000000015 00000 n 
+0000000354 00000 n 
+0000000434 00000 n 
+0000000483 00000 n 
+0000000754 00000 n 
+0000000945 00000 n 
+0000005343 00000 n 
+0000005450 00000 n 
+0000005557 00000 n 
+0000005669 00000 n 
+0000005775 00000 n 
+0000005891 00000 n 
+0000006139 00000 n 
+0000010373 00000 n 
+0000010481 00000 n 
+0000010589 00000 n 
+0000010702 00000 n 
+0000010970 00000 n 
+0000015331 00000 n 
+0000015439 00000 n 
+0000015707 00000 n 
+0000019586 00000 n 
+trailer
+<<
+/Size 23
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+19694
+%%EOF
